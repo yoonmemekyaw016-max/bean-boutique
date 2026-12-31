@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bean Boutique | Coffee Selection</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">BEAN BOUTIQUE</div>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="coffeeselection.html" class="active">Coffee Menu</a>
+            <a href="equipment.html">Equipment</a>
+            <a href="event.html">Events & Workshops</a>
+            <a href="offer.html">Offers</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="cart.html">Cart(<span id="cartCount">0</span>)</a>
+        </nav>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="menu-banner">
+        <div>
+            <p>BEAN BOUTIQUE COLLECTION</p>
+
+            <h1>Discover Our Coffee</h1>
+
+            <p>
+                Freshly prepared coffee, delicious flavours
+                and carefully selected ingredients.
+            </p>
+
+            <a href="#menu" class="menu-btn">Explore Menu</a>
+        </div>
+    </section>
+
+
+    <!-- SEARCH -->
+    <section class="search-area" id="menu">
+
+        <h2>Our Coffee Menu</h2>
+
+        <p>Find your favourite coffee and explore new flavours.</p>
+
+        <input
+            type="text"
+            id="coffeeSearch"
+            placeholder="Search your favourite coffee..."
+            aria-label="Search coffee products">
+
+        <p id="searchMessage" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- CATEGORY FILTER -->
+    <div class="filter-buttons">
+
+        <button class="filter-btn active" data-filter="all">
+            All Coffee
+        </button>
+
+        <button class="filter-btn" data-filter="black">
+            Black Coffee
+        </button>
+
+        <button class="filter-btn" data-filter="milk">
+            Milk-Based Coffee
+        </button>
+
+        <button class="filter-btn" data-filter="iced">
+            Iced Coffee
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCT CATALOGUE -->
+    <main class="menu-container">
+
+        <div class="menu-heading">
+            <h2>Our Coffee Collection</h2>
+            <p>Choose your favourite and add it to your basket.</p>
+        </div>
+
+        
+<div id="productContainer" class="product-grid">
+
+    <!-- BLACK COFFEE -->
+    <div class="product-card" data-category="black" data-name="espresso">
+        <img src="../images/espresso.jpg" alt="Espresso">
+        <div class="product-info">
+            <span class="category-label">Black Coffee</span>
+            <h3>Espresso</h3>
+            <p>Rich and concentrated coffee.</p>
+            <h4>7,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="1">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="black" data-name="double espresso">
+        <img src="../images/Double Espresso.jpg" alt="Double Espresso">
+        <div class="product-info">
+            <span class="category-label">Black Coffee</span>
+            <h3>Double Espresso</h3>
+            <p>A double shot of strong espresso.</p>
+            <h4>8,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="2">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="black" data-name="americano">
+        <img src="../images/Americano.jpg" alt="Americano">
+        <div class="product-info">
+            <span class="category-label">Black Coffee</span>
+            <h3>Americano</h3>
+            <p>Espresso mixed with hot water.</p>
+            <h4>7,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="3">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="black" data-name="macchiato">
+        <img src="../images/Macchiato.jpg" alt="Macchiato">
+        <div class="product-info">
+            <span class="category-label">Black Coffee</span>
+            <h3>Macchiato</h3>
+            <p>Espresso with a little milk foam.</p>
+            <h4>7,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="4">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- MILK-BASED COFFEE -->
+    <div class="product-card" data-category="milk" data-name="cappuccino">
+        <img src="../images/NESCAFÉ Cappuccino.jpg.avif" alt="Cappuccino">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Cappuccino</h3>
+            <p>Espresso with steamed milk and foam.</p>
+            <h4>9,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="5">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="cafe latte">
+        <img src="../images/Cafe Latte.jpg" alt="Cafe Latte">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Cafe Latte</h3>
+            <p>Smooth espresso with steamed milk.</p>
+            <h4>6,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="6">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="flat white">
+        <img src="../images/flat white.jpg" alt="Flat White">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Flat White</h3>
+            <p>Espresso with silky microfoam.</p>
+            <h4>7,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="7">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="cafe mocha">
+        <img src="../images/cafe mocha.jpg" alt="Cafe Mocha">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Cafe Mocha</h3>
+            <p>A delicious combination of coffee and chocolate.</p>
+            <h4>8,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="8">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="caramel macchiato">
+        <img src="../images/caramel macchiato.jpg" alt="Caramel Macchiato">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Caramel Macchiato</h3>
+            <p>Espresso, milk and caramel flavour.</p>
+            <h4>7,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="9">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="vanilla latte">
+        <img src="../images/vanilla latte.jpg" alt="Vanilla Latte">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Vanilla Latte</h3>
+            <p>Creamy latte with vanilla flavour.</p>
+            <h4>7,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="10">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="spanish latte">
+        <img src="../images/spanish latte.jpg" alt="Spanish Latte">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Spanish Latte</h3>
+            <p>Sweet and creamy Spanish-style latte.</p>
+            <h4>10,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="11">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="milk" data-name="brown sugar latte">
+        <img src="../images/brown sugar latte.jpg" alt="Brown Sugar Latte">
+        <div class="product-info">
+            <span class="category-label">Milk-Based Coffee</span>
+            <h3>Brown Sugar Latte</h3>
+            <p>Latte with a rich brown sugar flavour.</p>
+            <h4>9,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="12">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- ICED COFFEE -->
+    <div class="product-card" data-category="iced" data-name="iced americano">
+        <img src="../images/Iced Americano.jpg" alt="Iced Americano">
+        <div class="product-info">
+            <span class="category-label">Iced Coffee</span>
+            <h3>Iced Americano</h3>
+            <p>Espresso served with cold water and ice.</p>
+            <h4>9,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="13">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="iced" data-name="iced latte">
+        <img src="../images/Iced latte.jpg" alt="Iced Latte">
+        <div class="product-info">
+            <span class="category-label">Iced Coffee</span>
+            <h3>Iced Latte</h3>
+            <p>Cold milk combined with espresso.</p>
+            <h4>7,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="14">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="iced" data-name="iced mocha">
+        <img src="../images/Iced mocha.jpg" alt="Iced Mocha">
+        <div class="product-info">
+            <span class="category-label">Iced Coffee</span>
+            <h3>Iced Mocha</h3>
+            <p>Refreshing iced coffee with chocolate.</p>
+            <h4>9,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="15">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="iced" data-name="cold brew">
+        <img src="../images/cold brew.jpg" alt="Cold Brew">
+        <div class="product-info">
+            <span class="category-label">Iced Coffee</span>
+            <h3>Cold Brew</h3>
+            <p>Smooth coffee slowly brewed in cold water.</p>
+            <h4>8,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="16">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="iced" data-name="iced caramel macchiato">
+        <img src="../images/iced caramel mcchiato.jpg" alt="Iced Caramel Macchiato">
+        <div class="product-info">
+            <span class="category-label">Iced Coffee</span>
+            <h3>Iced Caramel Macchiato</h3>
+            <p>Iced espresso with milk and caramel.</p>
+            <h4>7,500 MMK</h4>
+            <button class="add-btn" type="button" data-id="17">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="iced" data-name="iced vanilla latte">
+        <img src="../images/Iced vanilla latte.jpg" alt="Iced Vanilla Latte">
+        <div class="product-info">
+            <span class="category-label">Iced Coffee</span>
+            <h3>Iced Vanilla Latte</h3>
+            <p>Cold latte with sweet vanilla flavour.</p>
+            <h4>10,000 MMK</h4>
+            <button class="add-btn" type="button" data-id="18">Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+
+<p id="noProducts" style="display:none; text-align:center;">
+    No coffee products found.
+</p>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>BEAN BOUTIQUE</h2>
+
+        <p>Your Perfect Coffee Experience.</p>
+
+        <p>Email: hello@beanboutique.com</p>
+
+        <p>Phone: +95 9 123 456 789</p>
+
+        <div class="footer-links">
+            <a href="home.html">Home</a>
+            <a href="equipment.html">Equipment</a>
+            <a href="event.html">Events & Workshops</a>
+            <a href="offer.html">Offers</a>
+            <a href="cart.html">Cart</a>
+        </div>
+
+        <div class="social-icons">
+
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="TikTok">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+            <a href="https://www.youtube.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+        <p>&copy; 2026 Bean Boutique. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- SEPARATE COFFEE JAVASCRIPT FILE -->
+    <script src="coffee.js"></script>
+
+</body>
+</html>

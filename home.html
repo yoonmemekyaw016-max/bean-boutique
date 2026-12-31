@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bean Boutique | Coffee Shop</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER AND NAVIGATION -->
+<header>
+    <div class="logo">BEAN BOUTIQUE</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="coffeeselection.html">Coffee Menu</a>
+        <a href="equipment.html">Equipment</a>
+        <a href="event.html">Events &Workshops</a>
+        <a href="offer.html">Offers</a>
+        <a href="#about">About Us</a>
+        <a href="cart.html">Cart(<span id="cartCount">0</span>)</a>
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="welcome">WELCOME TO BEAN BOUTIQUE</span>
+
+        <h1>Every Cup Tells a Story.</h1>
+
+        <p>
+            Discover the perfect coffee experience with
+            freshly brewed coffee, premium beans and
+            wonderful flavours.
+        </p>
+
+        <a href="coffeeselection.html" class="btn">
+            Explore Our Coffee
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- SEARCH SECTION -->
+<section class="search-section">
+
+    <div class="section-title">
+        <h2>Find Your Favourite</h2>
+        <p>Search for coffee, equipment and more.</p>
+    </div>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search coffee, iced coffee, equipment..."
+        aria-label="Search website content"
+    >
+
+    <p id="searchResult" aria-live="polite"></p>
+
+</section>
+
+
+<!-- COFFEE CATEGORIES -->
+<section id="categories">
+
+    <div class="section-title">
+        <h2>Explore Our Menu</h2>
+
+        <p>
+            Find your favourite coffee and discover new flavours.
+        </p>
+    </div>
+
+    <div class="categories">
+
+        <div class="category-card" data-search="black coffee espresso americano">
+            <img src="../images/coffee.jpg" alt="Freshly brewed black coffee">
+            <h3>Black Coffee</h3>
+            <p>Rich and classic coffee flavours.</p>
+            <a href="coffeeselection.html" class="card-link">Explore More</a>
+        </div>
+
+        <div class="category-card" data-search="milk coffee latte cappuccino">
+            <img src="../images/milk base coffee.jpg" alt="Milk-based coffee">
+            <h3>Milk-Based Coffee</h3>
+            <p>Smooth, creamy and delicious.</p>
+            <a href="coffeeselection.html" class="card-link">Explore More</a>
+        </div>
+
+        <div class="category-card" data-search="iced coffee cold brew">
+            <img src="../images/iced coffee.jpg" alt="Refreshing iced coffee">
+            <h3>Iced Coffee</h3>
+            <p>Refreshing coffee for every day.</p>
+            <a href="coffeeselection.html" class="card-link">Explore More</a>
+        </div>
+
+        <div class="category-card" data-search="coffee equipment french press espresso machine">
+            <img src="../images/coffee equipments.jpg" alt="Coffee brewing equipment">
+            <h3>Brewing Equipment</h3>
+            <p>Everything for your coffee experience.</p>
+            <a href="equipment.html" class="card-link">Explore More</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED PRODUCTS SLIDESHOW -->
+<section class="featured-section">
+
+    <div class="section-title">
+        <h2>Featured Products</h2>
+        <p>Discover some of our popular coffee selections.</p>
+    </div>
+
+    <div class="slider">
+
+        <div class="slide active">
+            <img src="../images/coffee.jpg" alt="Fresh coffee beans">
+            <div class="slide-content">
+                <h3>Premium Coffee Beans</h3>
+                <p>Carefully selected beans for a wonderful taste.</p>
+                <a href="coffeeselection.html" class="btn">Shop Coffee</a>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="../images/iced coffee.jpg" alt="Iced coffee">
+            <div class="slide-content">
+                <h3>Refreshing Iced Coffee</h3>
+                <p>Enjoy a refreshing coffee experience.</p>
+                <a href="coffeeselection.html" class="btn">Explore More</a>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="../images/coffee equipments.jpg" alt="Coffee brewing equipment">
+            <div class="slide-content">
+                <h3>Brewing Equipment</h3>
+                <p>Make your favourite coffee at home.</p>
+                <a href="equipment.html" class="btn">View Equipment</a>
+            </div>
+        </div>
+
+        <button class="slider-btn prev" onclick="changeSlide(-1)"
+            aria-label="Previous slide">&#10094;</button>
+
+        <button class="slider-btn next" onclick="changeSlide(1)"
+            aria-label="Next slide">&#10095;</button>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT US -->
+<section class="about" id="about">
+
+    <img src="../images/coffee cup.jpg"
+         alt="A freshly prepared cup of coffee">
+
+    <div class="about-text">
+
+        <h2>Our Coffee, Our Passion</h2>
+
+        <p>
+            At Bean Boutique, we believe every coffee moment
+            should be special. We carefully select quality
+            coffee beans and create delicious drinks for
+            every coffee lover.
+        </p>
+
+        <p>
+            Our goal is to bring people together through
+            quality coffee and a welcoming atmosphere.
+        </p>
+
+        <a href="aboutus.html" class="btn">Learn More</a>
+
+    </div>
+
+</section>
+
+
+<!-- SPECIAL OFFER -->
+<section class="offer-section">
+
+    <div>
+        <h2>A Special Treat for Coffee Lovers!</h2>
+
+        <p>
+            Discover our special offers and subscription
+            plans for your favourite coffee.
+        </p>
+
+        <a href="offer.html" class="btn">Explore Offers</a>
+    </div>
+
+</section>
+
+
+<!-- EVENTS -->
+<section class="event-section">
+
+    <div class="section-title">
+        <h2>Join Our Coffee Community</h2>
+        <p>Learn, experience and enjoy coffee together.</p>
+    </div>
+
+    <div class="event-box">
+        <img src="../images/coffee tasting.jpg"
+             alt="Coffee tasting experience">
+
+        <div>
+            <h3>Coffee Tasting & Workshops</h3>
+
+            <p>
+                Explore different coffee flavours and learn
+                brewing techniques with our coffee community.
+            </p>
+
+            <a href="event.html" class="btn">View Events</a>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- GOOGLE MAPS WIDGET -->
+<section class="map-section">
+
+    <div class="section-title">
+        <h2>Find Coffee Shops in Yangon</h2>
+        <p>Explore coffee shop locations using our interactive map.</p>
+    </div>
+
+    <iframe
+    class="coffee-map"
+    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d15277.405365403627!2d96.14209564650564!3d16.808917537449698!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1scoffee%20shops%20in%20Yangon%20Myanmar!5e0!3m2!1sen!2smm!4v1797920956619!5m2!1sen!2smm"
+    width="600"
+    height="450"
+    allowfullscreen
+    loading="lazy">
+    </iframe>
+
+
+
+</section>
+
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <h2>Stay Connected With Us</h2>
+
+    <p>
+        Subscribe to receive coffee news, updates and special offers.
+    </p>
+
+    <form onsubmit="subscribeNewsletter(event)">
+
+        <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email address"
+            aria-label="Email address"
+            required
+        >
+
+        <button type="submit" class="btn">
+            Subscribe
+        </button>
+
+    </form>
+
+    <p id="newsletterMessage" aria-live="polite"></p>
+
+</section>
+
+
+<!-- FIRST VISIT DISCOUNT POPUP -->
+<div class="modal" id="discountModal" role="dialog"
+     aria-modal="true" aria-labelledby="modalTitle">
+
+    <div class="modal-content">
+
+        <button class="close-btn" onclick="closeModal()"
+            aria-label="Close popup">&times;</button>
+
+        <h2 id="modalTitle">Welcome to Bean Boutique!</h2>
+
+        <p>Enjoy 10% OFF your first purchase.</p>
+
+        <p>Sign up with your email to discover our coffee offers.</p>
+
+        <form onsubmit="signupDiscount(event)">
+
+            <input
+                type="email"
+                id="discountEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit" class="btn">
+                Get My Discount
+            </button>
+
+        </form>
+
+        <p id="discountMessage" aria-live="polite"></p>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <h2>BEAN BOUTIQUE</h2>
+
+    <p>Your Perfect Coffee Experience.</p>
+
+    <p>Email: hello@beanboutique.com</p>
+
+    <p>Phone: +95 9 123 456 789</p>
+
+    <div class="footer-links">
+        <a href="coffeeselection.html">Coffee</a>
+        <a href="equipment.html">Equipment</a>
+        <a href="event.html">Events & Workshops</a>
+        <a href="offer.html">Offers</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div class="social-icons">
+
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/"
+               target="_blank"
+               aria-label="TikTok">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+            <a href="https://www.youtube.com/"
+               target="_blank"
+               aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+    <p>&copy; 2026 Bean Boutique. All Rights Reserved.</p>
+
+
+</footer>
+
+<script src="home.js"></script>
+</body>
+</html>
